@@ -1,4 +1,9 @@
 # 📄 AI Resume Analyzer
+## 🌐 Live Demo
+
+Try the application here:
+
+[AI Resume Analyzer](https://ai-resume-analyzer-kreddybalaji.streamlit.app/)
 
 An intelligent resume analysis web application built using Python and Streamlit. It helps job seekers evaluate their resumes against job descriptions, identify skill gaps, and receive improvement suggestions.
 
